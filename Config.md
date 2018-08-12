@@ -9,7 +9,7 @@ Config.json是RssToKindle的配置文件，为[JSON](https://en.wikipedia.org/wi
 3. **DynamicTitle**，是否启用动态标题，这有助于避免推送被当做垃圾邮件。
 4. **MaxDescriptionLength**，最大描述长度，新闻都会有一段简介，此字段限制最大简介长度。
 5. **ReceiverAddress**，接收推送邮件的地址(Kindle邮箱)，您可以在**Amazon官网-内容与设备-设置-个人文档设置-SendToKindle设置**中找到它。([中区直达](https://www.amazon.cn/hz/mycd/myx#/home/settings/payment "中国直达"))([美区直达](https://www.amazon.com/hz/mycd/myx#/home/settings/payment "美区直达"))
-6. **SenderAddress**，推送新闻邮件的发件地址，程序会使用此邮箱向kindle推送文档。强烈建议注册使用[Outlook](https://outlook.live.com/ "Outlook")邮箱。
+6. **SenderAddress**，推送新闻邮件的发件地址，程序会使用此邮箱向kindle推送文档。强烈建议您使用[Outlook](https://outlook.live.com/ "Outlook")邮箱。
 7. **SenderPassword**，发件邮箱的密码，填写您的Outlook邮箱密码。
 8. **EmailServer**，邮箱smtp地址，若使用Outlook，保持默认。
 9. **EmailPort**，smtp端口，若使用Outlook，保持默认。
