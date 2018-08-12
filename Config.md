@@ -4,6 +4,7 @@ Config.json是RssToKindle的配置文件，为[JSON](https://en.wikipedia.org/wi
 
 ## 各个部分说明
 1. **SendTime**，每天推送新闻的时间，为二十四小时制。每天到达此时间后，程序会自动抓取新闻并推送到Kindle。
+
 2. **Rss**，您的订阅地址，只有在此添加了订阅，才会推送。这是一个二维数组。其中保存了订阅的链接和名称，您可以按照个人喜好添加订阅。[Reabble](http://reabble.com/help "Reabble")有许多优秀的资源。**注意，请确保您的订阅已在ParseRules.json(解析规则)文件中配置了对应规则，否则将使用低体验的文本提取**
 3. **DynamicTitle**，是否启用动态标题，这有助于避免推送被当做垃圾邮件。
 4. **MaxDescriptionLength**，最大描述长度，新闻都会有一段简介，此字段限制最大简介长度。
