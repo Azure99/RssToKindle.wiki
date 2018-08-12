@@ -19,3 +19,5 @@ dotnet run -c Release
 ```bash
 dotnet run -c Release
 ```
+
+注:Linux下，您可以在[http://man.linuxde.net/screen](screen)中启动服务以使其不被关闭，先运行命令Screen -S RssToKindle，再运行程序。
